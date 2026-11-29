@@ -2,5 +2,5 @@ using UnityEngine;
 
 public class newScript
 {
-    int v = 1000;
+    int v = 10000;
 }
