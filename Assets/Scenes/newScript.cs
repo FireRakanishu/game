@@ -1,5 +1,5 @@
 using UnityEngine;
-//ouikhgyigfyug
+//ouikhgyigfyugqwe
 public class newScript
 {
     int a = 10000;
