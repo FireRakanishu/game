@@ -3,5 +3,5 @@ using UnityEngine;
 public class newScript
 {
     int a = 1000;
-    string s = "milkshake";
+    string r = "milkshake";
 }
